@@ -2,13 +2,7 @@
 pipeline {
     agent any
 
-    stages {
-        stage('Checkout') {
-            steps {
-                git branch: 'main',
-                    url: 'https://github.com/igiraneza180/juice-shop.git'
-            }
-        }
+   
 
         stage('Check Docker') {
             steps {
